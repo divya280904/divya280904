@@ -68,10 +68,27 @@ I also build full-stack applications using **React, Node.js, Express, SQL, Fireb
 
 ---
 
-## 🤝 Let's Connect
+## 💼 Data Analytics Freelance Services
 
-I'm open to opportunities in:
+I help businesses turn raw data into meaningful insights and actionable reports.
 
-**Data Analytics • Business Intelligence • Full Stack Development • AI-powered Applications**
+- **Data Cleaning & Preparation:** Clean Excel, CSV, and structured datasets using Python and Pandas.
+- **SQL Data Analysis:** Write queries, analyze business metrics, and identify trends.
+- **Power BI Dashboards:** Build interactive dashboards for sales, profitability, and customer performance.
+- **Exploratory Data Analysis:** Identify patterns, visualize findings, and communicate insights through concise reports.
 
-📫 Feel free to explore my repositories and connect with me.
+**Tools:** Python • Pandas • SQL • MySQL • Power BI • Excel
+
+📩 Open to freelance projects, short-term assignments, and ongoing reporting support.
+
+---
+
+## 🤝 Let's Work Together
+
+Need help with data cleaning, SQL analysis, or Power BI dashboards? I'd love to discuss your project.
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/divya-gupta-991b9428a)
+- 💻 GitHub: [Explore my projects](https://github.com/divya280904)
+- 📧 Email: divyaguptaa97@gmail.com
+
+Open to freelance data analytics projects and full-time opportunities.
