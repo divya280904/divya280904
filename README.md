@@ -77,17 +77,6 @@ End-to-end telecom customer churn analysis using Python, SQL/MySQL, and Power BI
 
 🔗 **[View Customer Churn Analysis](https://github.com/divya280904/customer-churn-analysis)**
 
-### Superstore Sales Analysis
-
-Sales and profitability analysis using Python, SQL/MySQL, and data visualization.
-
-- Sales and profit analysis.
-- Customer and product performance analysis.
-- Regional and category-wise performance.
-- Interactive sales analytics dashboard.
-
-🔗 **[View Superstore Analysis](https://github.com/divya280904/superstore-sales-analysis)**
-
 ---
 
 ## ⚡ What I'm Currently Working On
