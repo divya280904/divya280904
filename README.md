@@ -1,116 +1,129 @@
-Hi, I'm Divya Gupta 👋
-Full Stack Developer | AI Enthusiast | Data Analytics
+# Hi, I'm Divya Gupta 👋
 
-I build scalable full-stack web applications, AI-powered solutions, and intelligent automation systems that solve real-world problems.
+### Full Stack Developer | Next.js | React | Supabase | AI Enthusiast
 
-Passionate about combining modern web technologies with AI to create smart, user-friendly, and impactful digital experiences. I enjoy working across the stack — from designing responsive frontends and developing robust backend APIs to integrating AI models, building intelligent workflows, and managing databases.
+I build **modern web applications, scalable full-stack solutions, and AI-powered products** with a focus on clean architecture, responsive UI, database design, and practical business use cases.
 
-Currently focused on strengthening my expertise in Full Stack Development, Next.js, Generative AI, AI Agents, RAG Systems, and Backend Engineering.
+I work across the frontend and backend, building applications using **Next.js, React.js, Node.js, Express.js, Supabase, and SQL databases**. I also enjoy working with data analytics, automation, and AI technologies to create smarter applications.
 
-🛠️ Tech Stack
+---
 
-Frontend Development
+## 🛠️ Tech Stack
 
-JavaScript • React.js • Next.js •
-HTML5 • CSS3 • Tailwind CSS •
-Responsive Web Design
+**Frontend Development**
+- Next.js • React.js • JavaScript • TypeScript
+- HTML5 • CSS3 • Tailwind CSS
+- Responsive Design • REST API Integration
 
-Backend Development
+**Backend Development**
+- Node.js • Express.js
+- REST APIs • JWT Authentication • Role-Based Access Control
+- API Development • Server-side Logic
 
-Node.js • Express.js •
-REST APIs • Authentication •
-Server-side Development
+**Database & Backend Services**
+- Supabase • PostgreSQL • MySQL
+- MongoDB • Firebase • Firestore
+- Database Design • Row Level Security (RLS)
+- Supabase Auth • Storage
 
-Database & Backend Services
+**AI & Automation**
+- LangChain • LangGraph • RAG
+- OpenRouter • AI-powered Applications
+- n8n • Workflow Automation
 
-Supabase • PostgreSQL •
-MySQL • Firebase •
-Database Design • CRUD Operations
+**Data Analytics**
+- Python • Pandas • SQL • MySQL
+- Power BI • Excel • Data Visualization
 
-AI & Generative AI
+**Tools & Platforms**
+- Git • GitHub • VS Code
+- Vercel • Render • Railway
+- Postman • Supabase Dashboard
 
-LangChain • LangGraph •
-Retrieval-Augmented Generation (RAG) •
-AI Agents • LLM Integration •
-Prompt Engineering • n8n Automation
+---
 
-Programming & Data
+## 💻 Featured Full Stack Projects
 
-Python • Pandas • SQL •
-Data Processing • Data Visualization
+### AppZex – Multi-Tenant Project Management SaaS
 
-Tools & Platforms
+A multi-tenant project management application designed for agencies to manage teams, clients, projects, and tasks through role-based access.
 
-Git • GitHub • VS Code • Postman • Power BI
-🚀 Featured Projects
-🤖 AI-Powered Applications
+**Tech Stack:** Next.js • React • Node.js • Express.js • MySQL • Sequelize • JWT • OpenRouter
 
-Building intelligent applications that leverage LLMs, AI agents, and automation to improve user experiences and solve practical problems.
+- Multi-tenant architecture with agency-level data isolation.
+- Role-based access for Super Admins, Agency Admins, Team Members, and Clients.
+- Authentication and authorization using JWT.
+- Project, task, team, and client management.
+- AI integration using OpenRouter.
+- RESTful backend architecture.
 
-Integrating LLMs into web applications.
-Exploring RAG-based systems for context-aware responses.
-Developing AI workflows and agent-based applications.
-Automating repetitive tasks using n8n and AI integrations.
-💻 Full Stack Development
+🔗 **[View Live Application](https://multi-tenancy-project-management-sy.vercel.app/)**
 
-Developing end-to-end web applications using modern technologies.
+🔗 **[View GitHub Projects](https://github.com/divya280904)**
 
-Building responsive applications using React.js and Next.js.
-Developing backend services and REST APIs using Node.js and Express.js.
-Integrating Supabase, PostgreSQL, MySQL, and Firebase.
-Implementing authentication, database operations, and application logic.
-Creating dynamic, scalable, and user-friendly web experiences.
-📊 Customer Churn & Retention Analysis
+---
 
-An end-to-end data analytics project using Python, SQL/MySQL, and Power BI.
+## 📊 Featured Data Analytics Projects
 
-Analyzed 7,043 telecom customer records.
-Performed data cleaning and feature engineering using Pandas.
-Conducted SQL-based customer segmentation and churn analysis.
-Built an interactive 3-page Power BI dashboard.
+### Customer Churn & Retention Analysis
 
-🔗 View Project on GitHub
+End-to-end telecom customer churn analysis using Python, SQL/MySQL, and Power BI.
 
-📈 Superstore Sales Analysis
+- Analyzed 7,043 customer records.
+- Data cleaning and feature engineering using Pandas.
+- SQL-based customer segmentation and churn analysis.
+- Interactive 3-page Power BI dashboard.
+- Analysis of contracts, tenure, services, pricing, and customer segments.
+
+🔗 **[View Customer Churn Analysis](https://github.com/divya280904/customer-churn-analysis)**
+
+### Superstore Sales Analysis
 
 Sales and profitability analysis using Python, SQL/MySQL, and data visualization.
 
-Analyzed sales, profit, and customer performance.
-Explored regional and product category trends.
-Created interactive Tableau visualizations.
+- Sales and profit analysis.
+- Customer and product performance analysis.
+- Regional and category-wise performance.
+- Interactive sales analytics dashboard.
 
-🔗 View Project on GitHub
+🔗 **[View Superstore Analysis](https://github.com/divya280904/superstore-sales-analysis)**
 
-🧠 Currently Exploring
-Next.js and modern full-stack architecture
-Advanced React.js and frontend development
-Supabase, PostgreSQL, and database management
-Node.js, Express.js, and backend system design
-Generative AI and LLM-powered applications
-LangChain & LangGraph for AI workflows
-RAG pipelines and vector databases
-AI Agents and multi-agent systems
-n8n and intelligent workflow automation
-💼 What I Can Build
-Full Stack Web Applications: Modern, responsive applications using Next.js, React, Node.js, and Supabase.
-AI-Powered Applications: LLM integrations, intelligent chatbots, and context-aware AI solutions.
-AI Automation: AI agents, automated workflows, and business process automation.
-Backend Development: REST APIs, authentication, database integration, and server-side functionality.
-Data-Driven Applications: Applications that transform business data into meaningful insights.
-🤝 Let's Build Something Together!
+---
 
-I'm always excited to collaborate on innovative projects, explore emerging AI technologies, and build applications that make a difference.
+## ⚡ What I'm Currently Working On
 
-Open to:
+- Building full-stack applications using Next.js and TypeScript.
+- Developing backend services and REST APIs using Node.js and Express.
+- Working with Supabase, PostgreSQL, authentication, and RLS policies.
+- Designing scalable database architectures.
+- Exploring AI agents, RAG systems, and workflow automation.
+- Improving data analytics and business intelligence skills.
 
-Full Stack Developer opportunities
-AI Developer / Generative AI opportunities
-Freelance web development projects
-AI-powered application development
-Collaborative open-source projects
-📬 Connect With Me
-💼 LinkedIn: Connect with me
-💻 GitHub: Explore my projects
-📧 Email: divyaguptaa97@gmail.com
+---
 
-Let's turn ideas into intelligent applications! 🚀
+## 💼 Freelance Services
+
+I also work on freelance projects involving:
+
+- **Full Stack Development:** Responsive web applications using Next.js, React, Node.js, and Supabase.
+- **Frontend Development:** Modern, responsive, and user-friendly interfaces.
+- **Backend Development:** REST APIs, authentication, database integration, and business logic.
+- **Database Development:** PostgreSQL, MySQL, Supabase, and database design.
+- **Data Analytics:** Data cleaning, SQL analysis, and interactive Power BI dashboards.
+- **AI Integration:** AI-powered features, RAG applications, and workflow automation.
+
+---
+
+## 🤝 Let's Work Together
+
+I'm open to collaborating on full-stack applications, SaaS products, AI-powered solutions, and data analytics projects.
+
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/divya-gupta-991b9428a)
+- 💻 **GitHub:** [Explore my repositories](https://github.com/divya280904)
+- 📧 **Email:** divyaguptaa97@gmail.com
+
+**Open to Full Stack Developer opportunities, freelance projects, and collaborations.**
+
+---
+
+⭐ *Always learning, building, and exploring new technologies.*
