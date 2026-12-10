@@ -11,32 +11,32 @@ Currently focused on strengthening my expertise in Full Stack Development, Next.
 
 Frontend Development
 
-JavaScript • React.js • Next.js
-HTML5 • CSS3 • Tailwind CSS
+JavaScript • React.js • Next.js •
+HTML5 • CSS3 • Tailwind CSS •
 Responsive Web Design
 
 Backend Development
 
-Node.js • Express.js
-REST APIs • Authentication
+Node.js • Express.js •
+REST APIs • Authentication •
 Server-side Development
 
 Database & Backend Services
 
-Supabase • PostgreSQL
-MySQL • Firebase
+Supabase • PostgreSQL •
+MySQL • Firebase •
 Database Design • CRUD Operations
 
 AI & Generative AI
 
-LangChain • LangGraph
-Retrieval-Augmented Generation (RAG)
-AI Agents • LLM Integration
+LangChain • LangGraph •
+Retrieval-Augmented Generation (RAG) •
+AI Agents • LLM Integration •
 Prompt Engineering • n8n Automation
 
 Programming & Data
 
-Python • Pandas • SQL
+Python • Pandas • SQL •
 Data Processing • Data Visualization
 
 Tools & Platforms
