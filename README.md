@@ -1,94 +1,116 @@
-# Hi, I'm Divya Gupta 👋
+Hi, I'm Divya Gupta 👋
+Full Stack Developer | AI Enthusiast | Data Analytics
 
-### Data Analyst | Full Stack Developer | AI Enthusiast
+I build scalable full-stack web applications, AI-powered solutions, and intelligent automation systems that solve real-world problems.
 
-I build **data-driven dashboards, analytics projects, and AI-powered web applications**.
+Passionate about combining modern web technologies with AI to create smart, user-friendly, and impactful digital experiences. I enjoy working across the stack — from designing responsive frontends and developing robust backend APIs to integrating AI models, building intelligent workflows, and managing databases.
 
-Currently focused on strengthening my skills in **Data Analytics, SQL, Python, Power BI, and business intelligence**, while continuing to work with full-stack and AI technologies.
+Currently focused on strengthening my expertise in Full Stack Development, Next.js, Generative AI, AI Agents, RAG Systems, and Backend Engineering.
 
----
+🛠️ Tech Stack
 
-## 🛠️ Tech Stack
+Frontend Development
 
-**Data & Analytics**
-Python • Pandas • SQL • MySQL • Power BI • Data Visualization
+JavaScript • React.js • Next.js
+HTML5 • CSS3 • Tailwind CSS
+Responsive Web Design
 
-**Development**
-JavaScript • React.js • Node.js • Express.js • REST APIs • Tailwind CSS
+Backend Development
 
-**AI & Automation**
-LangChain • LangGraph • RAG • n8n • AI-powered applications
+Node.js • Express.js
+REST APIs • Authentication
+Server-side Development
 
-**Tools**
-Git • GitHub • VS Code
+Database & Backend Services
 
----
+Supabase • PostgreSQL
+MySQL • Firebase
+Database Design • CRUD Operations
 
-## 📊 Featured Data Analytics Projects
+AI & Generative AI
 
-### Customer Churn & Retention Analysis
+LangChain • LangGraph
+Retrieval-Augmented Generation (RAG)
+AI Agents • LLM Integration
+Prompt Engineering • n8n Automation
 
-End-to-end telecom customer churn analysis using **Python, SQL/MySQL, and Power BI**.
+Programming & Data
 
-* 7,043 customer records analyzed
-* Data cleaning and feature engineering with Pandas
-* SQL-based customer segmentation and churn analysis
-* Interactive 3-page Power BI dashboard
-* Analysis of contracts, tenure, services, pricing, and customer segments
+Python • Pandas • SQL
+Data Processing • Data Visualization
 
-🔗 **[View Customer Churn Analysis](https://github.com/divya280904/customer-churn-analysis)**
+Tools & Platforms
 
-### Superstore Sales Analysis
+Git • GitHub • VS Code • Postman • Power BI
+🚀 Featured Projects
+🤖 AI-Powered Applications
 
-Sales and profitability analysis using **Python, SQL/MySQL, Power BI, and data visualization**.
+Building intelligent applications that leverage LLMs, AI agents, and automation to improve user experiences and solve practical problems.
 
-* Sales and profit analysis
-* Customer and product analysis
-* Regional and category performance
-* Interactive Tableau dashboard
+Integrating LLMs into web applications.
+Exploring RAG-based systems for context-aware responses.
+Developing AI workflows and agent-based applications.
+Automating repetitive tasks using n8n and AI integrations.
+💻 Full Stack Development
 
-🔗 **[View Superstore Analysis](https://github.com/divya280904/superstore-sales-analysis)**
+Developing end-to-end web applications using modern technologies.
 
----
+Building responsive applications using React.js and Next.js.
+Developing backend services and REST APIs using Node.js and Express.js.
+Integrating Supabase, PostgreSQL, MySQL, and Firebase.
+Implementing authentication, database operations, and application logic.
+Creating dynamic, scalable, and user-friendly web experiences.
+📊 Customer Churn & Retention Analysis
 
-## 💻 Full-Stack & AI Projects
+An end-to-end data analytics project using Python, SQL/MySQL, and Power BI.
 
-I also build full-stack applications using **React, Node.js, Express, SQL, Firebase, and AI technologies**, with a focus on practical business use cases and automation.
+Analyzed 7,043 telecom customer records.
+Performed data cleaning and feature engineering using Pandas.
+Conducted SQL-based customer segmentation and churn analysis.
+Built an interactive 3-page Power BI dashboard.
 
----
+🔗 View Project on GitHub
 
-## 🎯 Currently Learning
+📈 Superstore Sales Analysis
 
-* Advanced SQL
-* Power BI & DAX
-* Statistical analysis
-* Machine learning
-* AI agents & automation
-* Data-driven product development
+Sales and profitability analysis using Python, SQL/MySQL, and data visualization.
 
----
+Analyzed sales, profit, and customer performance.
+Explored regional and product category trends.
+Created interactive Tableau visualizations.
 
-## 💼 Data Analytics Freelance Services
+🔗 View Project on GitHub
 
-I help businesses turn raw data into meaningful insights and actionable reports.
+🧠 Currently Exploring
+Next.js and modern full-stack architecture
+Advanced React.js and frontend development
+Supabase, PostgreSQL, and database management
+Node.js, Express.js, and backend system design
+Generative AI and LLM-powered applications
+LangChain & LangGraph for AI workflows
+RAG pipelines and vector databases
+AI Agents and multi-agent systems
+n8n and intelligent workflow automation
+💼 What I Can Build
+Full Stack Web Applications: Modern, responsive applications using Next.js, React, Node.js, and Supabase.
+AI-Powered Applications: LLM integrations, intelligent chatbots, and context-aware AI solutions.
+AI Automation: AI agents, automated workflows, and business process automation.
+Backend Development: REST APIs, authentication, database integration, and server-side functionality.
+Data-Driven Applications: Applications that transform business data into meaningful insights.
+🤝 Let's Build Something Together!
 
-- **Data Cleaning & Preparation:** Clean Excel, CSV, and structured datasets using Python and Pandas.
-- **SQL Data Analysis:** Write queries, analyze business metrics, and identify trends.
-- **Power BI Dashboards:** Build interactive dashboards for sales, profitability, and customer performance.
-- **Exploratory Data Analysis:** Identify patterns, visualize findings, and communicate insights through concise reports.
+I'm always excited to collaborate on innovative projects, explore emerging AI technologies, and build applications that make a difference.
 
-**Tools:** Python • Pandas • SQL • MySQL • Power BI • Excel
+Open to:
 
-📩 Open to freelance projects, short-term assignments, and ongoing reporting support.
+Full Stack Developer opportunities
+AI Developer / Generative AI opportunities
+Freelance web development projects
+AI-powered application development
+Collaborative open-source projects
+📬 Connect With Me
+💼 LinkedIn: Connect with me
+💻 GitHub: Explore my projects
+📧 Email: divyaguptaa97@gmail.com
 
----
-
-## 🤝 Let's Work Together
-
-Need help with data cleaning, SQL analysis, or Power BI dashboards? I'd love to discuss your project.
-
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/divya-gupta-991b9428a)
-- 💻 GitHub: [Explore my projects](https://github.com/divya280904)
-- 📧 Email: divyaguptaa97@gmail.com
-
-Open to freelance data analytics projects and full-time opportunities.
+Let's turn ideas into intelligent applications! 🚀
